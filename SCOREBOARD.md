@@ -375,7 +375,7 @@ ID and all new measurements will be filled in when verified.
 | 2 | Qwen2.5-0.5B-Instruct, SFT | Phase 2 SFT adapter | 31.67% | Not reported | Not recorded | Not recorded |
 | 3 | Qwen/Qwen3-1.7B, Zero-shot | No training | 38.33% (provisional) | 100% | — | — |
 | 3 | Qwen/Qwen3-1.7B, 3-shot | No training | 53.33% (provisional) | 100% | — | — |
-| 3 | Larger instruct model + SFT | LoRA (16-bit base) | Pending | Pending | Pending | Pending |
+| 3 | Qwen/Qwen3-1.7B + SFT | LoRA (16-bit base) | 45.00% (provisional) | 100% | 9.79 GB (reported) | 9.23 min |
 | 3 | Larger instruct model + SFT | QLoRA (4-bit NF4 base) | Pending | Pending | Pending | Pending |
 | 3 | Larger instruct model + SFT | QLoRA with Unsloth | Pending | Pending | Pending | Pending |
 | 3 | Best model, Q4_K_M GGUF on a laptop | Local deployment | Pending | Pending | — | — |
@@ -412,23 +412,37 @@ for the actual larger Phase 3 base model before filling those rows.
 - GPU: NVIDIA Tesla T4 (Kaggle)
 - Zero-shot and 3-shot baseline generation: Completed.
 - Baseline review sheets: Completed.
-- LoRA, QLoRA, Unsloth and local deployment evaluation: Pending.
+- LoRA inference and review sheets: Completed.
+- QLoRA, Unsloth and local deployment evaluation: Pending.
 
-### Phase 3 Baseline Evaluation Results
+### Phase 3 Evaluation Results
 
-| Metric | Zero-shot | 3-shot |
-|---|---:|---:|
-| Test questions | 30 | 30 |
-| Reviewer 1 accuracy | 40.00% | 56.67% |
-| Reviewer 2 accuracy | 36.67% | 50.00% |
-| Mean accuracy | 38.33% | 53.33% |
-| Exact reviewer agreement | 73.33% | 80.00% |
-| Refusal accuracy | 100% | 100% |
-| Mean latency | 5.94 s | 5.49 s |
+| Metric | Zero-shot | 3-shot | LoRA |
+|---|---:|---:|---:|
+| Test questions | 30 | 30 | 30 |
+| Reviewer 1 accuracy | 40.00% | 56.67% | 50.00% |
+| Reviewer 2 accuracy | 36.67% | 50.00% | 40.00% |
+| Mean accuracy | 38.33% | 53.33% | 45.00% |
+| Exact reviewer agreement | 73.33% | 80.00% | 80.00% |
+| Refusal accuracy | 100% | 100% | 100% |
+| Mean latency | 5.94 s | 5.49 s | 2.61 s |
 
-The 3-shot baseline improved weighted accuracy by
-15 percentage points compared with the zero-shot baseline.
+### LoRA Training Results
+
+- Training time: 9.23 minutes.
+- Reported peak GPU memory: 9.79 GB.
+- Epochs: 3.
+- Training loss: 2.38749.
+- Validation loss: 2.06650.
+
+LoRA improved weighted accuracy by 6.67 percentage points
+compared with zero-shot, but scored 8.33 percentage points
+below the 3-shot baseline.
+
+All three runs used the same 30 test questions and
+consistent decoding settings.
 
 Scores use the 1 / 0.5 / 0 rubric.
-The results are provisional until independent human
+Results are provisional until independent human
 reviewer provenance is confirmed.
+The adapter training revision was not recorded.
