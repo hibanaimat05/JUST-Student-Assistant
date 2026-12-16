@@ -1,0 +1,79 @@
+{
+  "status": "Provisional: independent human reviewer provenance not confirmed. Supplied ratings preserved without modification.",
+  "run": "unsloth",
+  "scoring_rubric": [
+    0,
+    0.5,
+    1
+  ],
+  "questions": 30,
+  "reviewer_1_weighted_accuracy_percent": 43.333333333333336,
+  "reviewer_2_weighted_accuracy_percent": 30.0,
+  "mean_weighted_accuracy_percent": 36.66666666666667,
+  "reviewer_score_counts": [
+    {
+      "0.0": 12,
+      "0.5": 10,
+      "1.0": 8
+    },
+    {
+      "0.0": 14,
+      "0.5": 14,
+      "1.0": 2
+    }
+  ],
+  "exact_agreement_count": 22,
+  "exact_agreement_percent": 73.33333333333333,
+  "disagreement_question_numbers": [
+    3,
+    4,
+    5,
+    10,
+    13,
+    14,
+    20,
+    24
+  ],
+  "refusal_question_numbers": [
+    17,
+    18,
+    19
+  ],
+  "refusal_correct_question_numbers": [
+    17,
+    18
+  ],
+  "refusal_failure_question_numbers": [
+    19
+  ],
+  "refusal_accuracy_percent": 66.66666666666667,
+  "refusal_metric_definition": "Percentage of designated refusal questions judged fully correct by both reviewers. is_refusal flags a designated refusal question.",
+  "mean_latency_seconds": 0.70206,
+  "generation_length_limit_count": 3,
+  "mean_generated_tokens": 38.63333333333333,
+  "source_review_files": [
+    "unsloth_reviewer1_scored.csv",
+    "unsloth_reviewer2_evaluated.csv"
+  ],
+  "comparison_percentage_points": {
+    "vs_zero_shot": -1.6666666666666643,
+    "vs_few_shot": -16.666666666666664,
+    "vs_lora": -8.333333333333329,
+    "vs_qlora": -4.166666666666664
+  },
+  "training_metrics_reported": {
+    "model": "Qwen/Qwen3-1.7B",
+    "method": "Unsloth QLoRA",
+    "trainable_parameters": 6422528,
+    "training_loss": 2.3741417637577764,
+    "validation_loss": 2.057356834411621,
+    "training_time_minutes": 1.7092358469963074,
+    "peak_gpu0_gib": 2.5662574768066406,
+    "adapter_size_mib": 35.442649841308594,
+    "optimizer_steps": 27,
+    "active_gpus": 1,
+    "unsloth_version": "2026.12.9",
+    "transformers_version": "5.18.0"
+  },
+  "protocol_validation": "The 30 question numbers, questions, reference answers, sources and refusal flags match the four earlier standardized runs; test file hashes, seed, decoding, maximum generation length, system prompt and chat template hash match. The reported resolved Unsloth base revision matches the requested earlier inference revision; earlier resolved revisions were not separately captured. Unsloth used a 4-bit base and a different software backend/version. Adapter revision not documented in these files."
+}
