@@ -1,0 +1,14 @@
+{
+    "model": "Qwen/Qwen3-1.7B",
+    "method": "Unsloth QLoRA",
+    "trainable_parameters": 6422528,
+    "training_loss": 2.3741417637577764,
+    "validation_loss": 2.057356834411621,
+    "training_time_minutes": 1.7092358469963074,
+    "peak_gpu0_gib": 2.5662574768066406,
+    "adapter_size_mib": 35.442649841308594,
+    "optimizer_steps": 27,
+    "active_gpus": 1,
+    "unsloth_version": "2026.12.9",
+    "transformers_version": "5.18.0"
+}
