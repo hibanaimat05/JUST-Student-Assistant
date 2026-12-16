@@ -376,7 +376,7 @@ ID and all new measurements will be filled in when verified.
 | 3 | Qwen/Qwen3-1.7B, Zero-shot | No training | 38.33% (provisional) | 100% | — | — |
 | 3 | Qwen/Qwen3-1.7B, 3-shot | No training | 53.33% (provisional) | 100% | — | — |
 | 3 | Qwen/Qwen3-1.7B + SFT | LoRA (16-bit base) | 45.00% (provisional) | 100% | 9.79 GB (reported) | 9.23 min |
-| 3 | Larger instruct model + SFT | QLoRA (4-bit NF4 base) | Pending | Pending | Pending | Pending |
+| 3 | Qwen/Qwen3-1.7B + SFT | QLoRA (4-bit NF4 base) | 40.83% (provisional) | 66.67% | 3.06 GiB | 3.19 min |
 | 3 | Larger instruct model + SFT | QLoRA with Unsloth | Pending | Pending | Pending | Pending |
 | 3 | Best model, Q4_K_M GGUF on a laptop | Local deployment | Pending | Pending | — | — |
 
@@ -413,19 +413,20 @@ for the actual larger Phase 3 base model before filling those rows.
 - Zero-shot and 3-shot baseline generation: Completed.
 - Baseline review sheets: Completed.
 - LoRA inference and review sheets: Completed.
-- QLoRA, Unsloth and local deployment evaluation: Pending.
+- QLoRA standardized inference and review sheets: Completed.
+- Unsloth and local deployment evaluation: Pending.
 
 ### Phase 3 Evaluation Results
 
-| Metric | Zero-shot | 3-shot | LoRA |
-|---|---:|---:|---:|
-| Test questions | 30 | 30 | 30 |
-| Reviewer 1 accuracy | 40.00% | 56.67% | 50.00% |
-| Reviewer 2 accuracy | 36.67% | 50.00% | 40.00% |
-| Mean accuracy | 38.33% | 53.33% | 45.00% |
-| Exact reviewer agreement | 73.33% | 80.00% | 80.00% |
-| Refusal accuracy | 100% | 100% | 100% |
-| Mean latency | 5.94 s | 5.49 s | 2.61 s |
+| Metric | Zero-shot | 3-shot | LoRA | QLoRA |
+|---|---:|---:|---:|---:|
+| Test questions | 30 | 30 | 30 | 30 |
+| Reviewer 1 accuracy | 40.00% | 56.67% | 50.00% | 46.67% |
+| Reviewer 2 accuracy | 36.67% | 50.00% | 40.00% | 35.00% |
+| Mean accuracy | 38.33% | 53.33% | 45.00% | 40.83% |
+| Exact reviewer agreement | 73.33% | 80.00% | 80.00% | 76.67% |
+| Refusal accuracy | 100% | 100% | 100% | 66.67% |
+| Mean latency | 5.94 s | 5.49 s | 2.61 s | 3.34 s |
 
 ### LoRA Training Results
 
@@ -435,14 +436,29 @@ for the actual larger Phase 3 base model before filling those rows.
 - Training loss: 2.38749.
 - Validation loss: 2.06650.
 
-LoRA improved weighted accuracy by 6.67 percentage points
-compared with zero-shot, but scored 8.33 percentage points
-below the 3-shot baseline.
+### QLoRA Training Results
 
-All three runs used the same 30 test questions and
-consistent decoding settings.
+- Training time: 3.19 minutes.
+- Reported peak GPU memory: 3.06 GiB.
+- Active GPUs: 1.
+- Optimizer steps: 27.
+- Training loss: 4.74685.
+- Validation loss: 4.09821.
+
+### Results Analysis
+
+LoRA improved weighted accuracy by 6.67 percentage points compared with zero-shot.
+
+QLoRA improved weighted accuracy by 2.50 percentage points compared with zero-shot, but scored 4.17 percentage points below LoRA.
+
+QLoRA reported lower GPU memory usage and shorter training time, although the training configurations differed.
+
+QLoRA correctly refused questions 17 and 18 but failed question 19.
+
+All four runs used the same 30 test questions and consistent decoding settings.
 
 Scores use the 1 / 0.5 / 0 rubric.
-Results are provisional until independent human
-reviewer provenance is confirmed.
-The adapter training revision was not recorded.
+
+Results are provisional until independent human reviewer provenance is confirmed.
+
+Adapter training revisions were not recorded. The requested base revision and QLoRA inference adapter revision are documented in the metadata.
