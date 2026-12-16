@@ -1,0 +1,13 @@
+{
+    "model": "Qwen/Qwen3-1.7B",
+    "method": "QLoRA NF4",
+    "trainable_parameters": 6422528,
+    "training_loss": 4.746847770832203,
+    "validation_loss": 4.09821081161499,
+    "training_time_minutes": 3.1944028695424396,
+    "peak_gpu0_gib": 3.059169292449951,
+    "peak_gpu1_gib": 0.0,
+    "adapter_size_mib": 35.437716484069824,
+    "optimizer_steps": 27,
+    "active_gpus": 1
+}
