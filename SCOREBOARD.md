@@ -373,8 +373,8 @@ ID and all new measurements will be filled in when verified.
 | 2 | Qwen2.5-0.5B-Instruct, base | No training | 30.00% | Not reported | — | — |
 | 2 | Qwen2.5-0.5B-Instruct, CPT | Phase 2 CPT adapter | 28.33% | Not reported | Not recorded | Not recorded |
 | 2 | Qwen2.5-0.5B-Instruct, SFT | Phase 2 SFT adapter | 31.67% | Not reported | Not recorded | Not recorded |
-| 3 | Larger instruct model, zero-shot | No training | Pending | Pending | — | — |
-| 3 | Larger instruct model, 3-shot | No training | Pending | Pending | — | — |
+| 3 | Qwen/Qwen3-1.7B, Zero-shot | No training | 38.33% (provisional) | 100% | — | — |
+| 3 | Qwen/Qwen3-1.7B, 3-shot | No training | 53.33% (provisional) | 100% | — | — |
 | 3 | Larger instruct model + SFT | LoRA (16-bit base) | Pending | Pending | Pending | Pending |
 | 3 | Larger instruct model + SFT | QLoRA (4-bit NF4 base) | Pending | Pending | Pending | Pending |
 | 3 | Larger instruct model + SFT | QLoRA with Unsloth | Pending | Pending | Pending | Pending |
@@ -407,6 +407,28 @@ for the actual larger Phase 3 base model before filling those rows.
 
 ### Phase 3 status
 
-- Larger base model ID and revision: Pending team confirmation.
-- Phase 3 scores, training costs, and deployment measurements: Pending.
-- Final model comparison and error analysis: Pending.
+- Base model: Qwen/Qwen3-1.7B
+- Model precision: FP16
+- GPU: NVIDIA Tesla T4 (Kaggle)
+- Zero-shot and 3-shot baseline generation: Completed.
+- Baseline review sheets: Completed.
+- LoRA, QLoRA, Unsloth and local deployment evaluation: Pending.
+
+### Phase 3 Baseline Evaluation Results
+
+| Metric | Zero-shot | 3-shot |
+|---|---:|---:|
+| Test questions | 30 | 30 |
+| Reviewer 1 accuracy | 40.00% | 56.67% |
+| Reviewer 2 accuracy | 36.67% | 50.00% |
+| Mean accuracy | 38.33% | 53.33% |
+| Exact reviewer agreement | 73.33% | 80.00% |
+| Refusal accuracy | 100% | 100% |
+| Mean latency | 5.94 s | 5.49 s |
+
+The 3-shot baseline improved weighted accuracy by
+15 percentage points compared with the zero-shot baseline.
+
+Scores use the 1 / 0.5 / 0 rubric.
+The results are provisional until independent human
+reviewer provenance is confirmed.
