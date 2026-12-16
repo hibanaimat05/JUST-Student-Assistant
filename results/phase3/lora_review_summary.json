@@ -1,0 +1,40 @@
+{
+  "status": "Provisional: independent human reviewer provenance not confirmed. Scores are as supplied and were not modified.",
+  "scoring_rubric": [
+    0,
+    0.5,
+    1
+  ],
+  "run": "lora",
+  "questions": 30,
+  "reviewer_1_weighted_accuracy_percent": 50.0,
+  "reviewer_2_weighted_accuracy_percent": 40.0,
+  "mean_weighted_accuracy_percent": 45.0,
+  "exact_agreement_count": 24,
+  "exact_agreement_percent": 80.0,
+  "disagreement_question_numbers": [
+    5,
+    11,
+    12,
+    14,
+    20,
+    24
+  ],
+  "refusal_question_numbers": [
+    17,
+    18,
+    19
+  ],
+  "refusal_accuracy_percent": 100.0,
+  "mean_latency_seconds": 2.6137033333333335,
+  "generation_length_limit_count": 1,
+  "source_review_files": [
+    "lora_reviewer1_scored.csv",
+    "lora_reviewer2_evaluated.csv"
+  ],
+  "comparison_to_phase3_baselines": {
+    "lora_minus_zero_shot_percentage_points": 6.666666666666664,
+    "lora_minus_few_shot_percentage_points": -8.333333333333336
+  },
+  "protocol_validation": "All 30 test questions, reference answers, source fields, test file hashes, requested base revision, seed, decoding, maximum new tokens and recorded runtime settings match the Phase 3 baselines. Base resolved revision and adapter training revision were not recorded; the requested inference revision is recorded in lora_metadata.json."
+}
