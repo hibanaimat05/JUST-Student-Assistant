@@ -1,0 +1,60 @@
+{
+  "status": "Provisional: independent human reviewer provenance not confirmed. Scores are as supplied and were not modified.",
+  "run": "qlora_standardized",
+  "scoring_rubric": [
+    0,
+    0.5,
+    1
+  ],
+  "questions": 30,
+  "reviewer_1_weighted_accuracy_percent": 46.666666666666664,
+  "reviewer_2_weighted_accuracy_percent": 35.0,
+  "mean_weighted_accuracy_percent": 40.83333333333333,
+  "exact_agreement_count": 23,
+  "exact_agreement_percent": 76.66666666666667,
+  "disagreement_question_numbers": [
+    3,
+    4,
+    5,
+    10,
+    14,
+    20,
+    24
+  ],
+  "refusal_question_numbers": [
+    17,
+    18,
+    19
+  ],
+  "refusal_accuracy_percent": 66.66666666666667,
+  "refusal_correct_question_numbers": [
+    17,
+    18
+  ],
+  "refusal_failure_question_numbers": [
+    19
+  ],
+  "refusal_metric_definition": "Percentage of designated refusal questions judged fully correct by both reviewers. is_refusal marks a designated refusal question, not a successful refusal.",
+  "mean_latency_seconds": 3.34177,
+  "generation_length_limit_count": 1,
+  "source_review_files": [
+    "qlora_standardized_reviewer1_scored.csv",
+    "qlora_standardized_reviewer2_evaluated.csv"
+  ],
+  "comparison_percentage_points": {
+    "vs_zero_shot": 2.499999999999993,
+    "vs_few_shot": -12.500000000000007,
+    "vs_lora": -4.166666666666671
+  },
+  "training_metrics_reported_in_qlora_metrics_json": {
+    "training_time_minutes": 3.1944028695424396,
+    "peak_gpu0_gib": 3.059169292449951,
+    "peak_gpu1_gib": 0.0,
+    "active_gpus": 1,
+    "training_loss": 4.746847770832203,
+    "validation_loss": 4.09821081161499,
+    "optimizer_steps": 27,
+    "trainable_parameters": 6422528
+  },
+  "protocol_validation": "All 30 questions, reference answers, source fields, test file hashes, requested base revision, seed, decoding, maximum new tokens and runtime settings (except intended NF4 base precision) match the baseline runs. The actual resolved base revision was not separately recorded; the requested inference base revision and adapter revision are recorded in the metadata."
+}

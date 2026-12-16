@@ -1,0 +1,31 @@
+{
+  "run": "qlora_standardized",
+  "backend": "hf",
+  "checkpoint": "Qwen/Qwen3-1.7B",
+  "requested_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "adapter": "just-student-assistant/JUST-Qwen-QLoRA",
+  "adapter_revision": "482f4f7ac769fc88cfc18e54abb476b19c476d95",
+  "four_bit": true,
+  "seed": 42,
+  "system_prompt": "",
+  "few_shot_count": 0,
+  "few_shot_examples": [],
+  "reference_file": "/kaggle/working/JUST-Student-Assistant-qlora-eval/data/tests/test_reference_answers.jsonl",
+  "reference_sha256": "177073918fafc3ef17df16e97db8b37c34f0dfb11717ad5010f96f40b09d4237",
+  "question_file": "/kaggle/working/JUST-Student-Assistant-qlora-eval/data/tests/test_questions.csv",
+  "question_sha256": "9ee0a7ee7440cdb8b438e54ebd601ee2f48fab7464d62216a1cafde159fdb05e",
+  "decoding": "greedy",
+  "temperature": 0,
+  "max_new_tokens": 150,
+  "total_questions": 30,
+  "runtime": {
+    "resolved_model_revision": null,
+    "transformers_version": "5.20.2",
+    "torch_version": "2.11.0+cu130",
+    "device": "cuda:0",
+    "gpu": "Tesla T4",
+    "base_precision": "NF4",
+    "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "thinking": "disabled via the model chat template where supported"
+  }
+}
