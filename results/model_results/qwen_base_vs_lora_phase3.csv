@@ -1,0 +1,8 @@
+﻿Metric,Qwen Base,Qwen LoRA
+Total Questions,30.0,30.0
+Fully Correct,6.0,8.0
+Partially Correct,9.0,13.0
+Incorrect,15.0,9.0
+Hallucination,13.0,8.0
+Weighted Score,10.5,14.5
+Weighted Score Percentage,35.0,48.33
