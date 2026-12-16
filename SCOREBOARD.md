@@ -359,3 +359,54 @@ performance on unseen questions.
 
 Independent human evaluation completed for Base, CPT, and SFT.
 The summary files were generated from the two reviewers' ratings.
+
+
+## 13. Combined Phase 2 and Phase 3 Scoreboard
+
+The Phase 2 accuracy values below are copied from Section 12 (the completed
+independent human evaluation), not from the earlier provisional/manual reviews.
+No Phase 2 predictions or scores have been changed or re-scored. The Phase 3 model
+ID and all new measurements will be filled in when verified.
+
+| Phase | Model | Method | Accuracy | Refusal accuracy | Peak GPU memory | Training time |
+|---|---|---|---:|---:|---|---|
+| 2 | Qwen2.5-0.5B-Instruct, base | No training | 30.00% | Not reported | — | — |
+| 2 | Qwen2.5-0.5B-Instruct, CPT | Phase 2 CPT adapter | 28.33% | Not reported | Not recorded | Not recorded |
+| 2 | Qwen2.5-0.5B-Instruct, SFT | Phase 2 SFT adapter | 31.67% | Not reported | Not recorded | Not recorded |
+| 3 | Larger instruct model, zero-shot | No training | Pending | Pending | — | — |
+| 3 | Larger instruct model, 3-shot | No training | Pending | Pending | — | — |
+| 3 | Larger instruct model + SFT | LoRA (16-bit base) | Pending | Pending | Pending | Pending |
+| 3 | Larger instruct model + SFT | QLoRA (4-bit NF4 base) | Pending | Pending | Pending | Pending |
+| 3 | Larger instruct model + SFT | QLoRA with Unsloth | Pending | Pending | Pending | Pending |
+| 3 | Best model, Q4_K_M GGUF on a laptop | Local deployment | Pending | Pending | — | — |
+
+### Shared evaluation protocol for Phase 3
+
+- Use the same 30 test questions from Phase 2 without training on them.
+- Use greedy decoding (`do_sample=False`, or temperature 0 for local inference)
+  and a maximum of 150 new tokens per answer, matching the standardized Phase 2
+  three-model evaluation in Section 10.
+- Apply the selected larger instruct model's own chat template consistently.
+- Use two independent human reviewers with the same 1 / 0.5 / 0 scoring rubric.
+  Report their exact agreement and the mean score across all 30 questions.
+- Record refusal accuracy consistently for the three designated refusal questions
+  (17–19). The Phase 2 human-review refusal results are not available in this
+  scoreboard; recover the originally recorded metric if available rather than
+  treating an earlier SFT review as the final human evaluation.
+- Use three non-test examples for the few-shot run, drawn from the training data.
+- Use the same larger base model and revision for every Phase 3 run.
+
+### Baseline provenance check
+
+Section 5 lists `data/tests/qwen_30_test_predictions_recovered.csv` and
+`data/tests/qwen_30_evaluation_scored.csv` under the Phase 2 Qwen SFT evaluation.
+The earlier SFT review's 45% weighted score is not the Phase 3 zero-shot baseline.
+The Phase 2 model (Qwen2.5-0.5B-Instruct) is smaller than the Phase 3 model required
+by the assignment. Generate or recover a verified zero-shot and 3-shot evaluation
+for the actual larger Phase 3 base model before filling those rows.
+
+### Phase 3 status
+
+- Larger base model ID and revision: Pending team confirmation.
+- Phase 3 scores, training costs, and deployment measurements: Pending.
+- Final model comparison and error analysis: Pending.
