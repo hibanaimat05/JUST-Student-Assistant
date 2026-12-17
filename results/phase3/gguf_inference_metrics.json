@@ -1,0 +1,16 @@
+{
+    "model": "Qwen3-1.7B merged LoRA GGUF",
+    "quantization": "Q4_K_M",
+    "backend": "llama.cpp b13412",
+    "total_questions": 30,
+    "mean_latency_seconds": 0.33085633333333336,
+    "total_inference_time_seconds": 10.031,
+    "mean_generated_tokens": 41.63333333333333,
+    "generation_length_limit_count": 3,
+    "seed": 42,
+    "temperature": 0,
+    "max_new_tokens": 150,
+    "decoding": "greedy",
+    "system_prompt": "",
+    "few_shot_count": 0
+}
