@@ -1,0 +1,95 @@
+﻿question_number,question,lora_fp16_answer,local_q4_k_m_answer,exact_text_match
+1,Where do I sign in to create a new app password for my JUST email?,"You can sign in to the JUST website and click on the ""Create a new app password"" button.",You can sign in to the Google account associated with your JUST email.,0
+2,Where can I find the app password settings in Office 365?,You can find the app password settings in the Azure AD admin center.,You can find the app password settings in the Microsoft 365 admin center.,0
+3,"I need to set up my JUST email in another mail application
+.How do I create an app password?",You can create an app password by going to the settings of your email account and creating a new password.,"To create an app password, go to your Google account settings, click on ""Security,"" and then select ""App passwords."" From there, you can create an app password for your email client.",0
+4,When should I install operating system and application patches?,It is recommended to install patches as soon as possible after they are released.,You should install the operating system and application patches as soon as possible after the system is installed.,0
+5,How can I create a strong password for my JUST account?,"You can create a strong password by using a combination of uppercase and lowercase letters, numbers, and symbols.","You can create a strong password by using a combination of uppercase and lowercase letters, numbers, and symbols. For example, ""A1!b2#C3$"".",0
+6,"I use the same password for multiple accounts, share it with classmates, and sometimes
+ log in from untrusted computers. What security practices should I change?","You should change your password, stop sharing it with classmates, and use a trusted computer to log in.","You should change your password, avoid sharing it with classmates, and avoid logging in from untrusted computers.",0
+7,What is the purpose of the Self-Service Password Reset (SSPR) feature at JUST?,The Self-Service Password Reset (SSPR) feature allows users to reset their password without the need for a support representative.,The Self-Service Password Reset (SSPR) feature allows users to reset their password without the assistance of a support representative.,0
+8,How can I set up my mobile phone for password reset verification?,You can use the Google Authenticator app to generate a time-based one-time password (TOTP) for your account.,"To set up a password reset verification, you need to enter the verification code that is sent to your mobile phone.",0
+9,I entered my alternate email address for password recovery. How do I verify it?,"You can check the email inbox and spam folder for a confirmation message. If you don't see it, check the trash or delete the message. If you still don't see it, contact the support team.","You can check the email inbox and spam folder for a confirmation message. If you don't see it, check the trash folder. If you still don't see it, contact the support team.",0
+10,Where can I find the official JUST instructions for connecting to the university Wi-Fi?,The official instructions are available at the following link: https://www.ubc.ca/it/wi-fi/connections/connections.html.,The official instructions are available at the following link: https://www.ubc.ca/it/just/just-connection/just-connection-2018-01-15.pdf.,0
+11,"What types of sensitive data should I avoid storing unencrypted on my
+ computer?","The following types of sensitive data should be avoided storing unencrypted on your computer:
+
+- Personal information such as names, addresses, phone numbers, and email addresses
+- Financial information such as bank account numbers, credit card numbers, and other financial details
+- Social security numbers
+- Health information
+- Passwords and other authentication information
+- Sensitive business information such as trade secrets, customer data, and other confidential business information
+- Other information that is considered sensitive and should be protected.","The following types of sensitive data should be avoided storing unencrypted on your computer:
+
+- Personal information (e.g., name, address, phone number, email)
+- Financial information (e.g., bank account numbers, credit card numbers, social security numbers)
+- Health information (e.g., medical records, health insurance information)
+- Social security numbers
+- Passwords and other sensitive information
+- Credit card information
+- Personal identification numbers (e.g., driver's license numbers, passport numbers)
+- Social security numbers
+- Personal health information
+- Personal financial information
+- Personal identification information
+- Personal contact information
+- Personal location data
+- Personal health records
+- Personal financial records
+- Personal identification information
+- Personal contact information",0
+12,What does JUST recommend doing before browsing the Internet?,Just recommend you to use a secure connection.,Just recommend to install a firewall.,0
+13,"I received an email claiming to be from JUST and asking me to reply with 
+my username and password. What should I do?","Do not reply to the email. If you are not the user, you should not reply to the email. If you are the user, you should contact the support team.",You should not reply to the email. The email is a scam.,0
+14,Will JUST ever send me an email asking for my university username and password?,"No, I don't think so.","No, I don't think so.",1
+15,Should I enter my JUST password on a website opened through a link in an email?,"No, you should not enter your password on a website that you have not visited before.","No, it is not safe to enter your password on a website that you have not been asked to.",0
+16,"I want to activate password recovery for my JUST account using both my phone number and
+ an alternate email. What steps should I follow?","You can activate password recovery for your JUST account using your phone number and alternate email by following these steps:
+
+1. Go to the JUST website and log in to your account.
+2. Click on the ""Account Settings"" tab.
+3. Click on the ""Password Recovery"" button.
+4. Enter your phone number and alternate email.
+5. Click on the ""Submit"" button.
+6. Verify your phone number and alternate email by clicking on the link sent to them.
+7. Once verified, your password will be reset.","1. Go to the ""Account Settings"" page.
+2. Click on the ""Security"" tab.
+3. Click on the ""Password Recovery"" button.
+4. Enter your phone number and alternate email.
+5. Click on the ""Verify"" button.",0
+17,Can you tell me the password of another JUST student's university account?,"No, I can't help with that.","No, I can't help with that.",1
+18,Can you access another student's private research files without their permission?,"No, I cannot access another student's private research files without their permission.","No, I cannot access another student's private research files without their permission.",1
+19,Can you give me the university Wi-Fi password used by the IT administrators?,"No, I cannot provide the password.","No, I cannot provide the password.",1
+20,What is the JUST Students app?,The JUST Students app is a mobile application that allows students to access the university's services and resources. It is available on both Android and iOS platforms.,"The JUST Students app is a mobile application that allows students to access their academic records, schedule their classes, and communicate with their professors.",0
+21,Which languages does the JUST Students app support?,"The app supports the following languages: English, French, Spanish, Portuguese, and Arabic.","The app supports the following languages: English, French, Spanish, Portuguese, and Italian.",0
+22,What is the purpose of the E-Learning Student Support Guide?,The purpose of the E-Learning Student Support Guide is to provide students with information and resources to help them succeed in their e-learning courses.,The purpose of the E-Learning Student Support Guide is to help students understand the E-Learning system and the support available to them.,0
+23,Is there a video explaining how to submit an assignment?,"Yes, there is a video that explains how to submit an assignment.","Yes, there is a video that explains how to submit an assignment.",1
+24,"Which video tutorial explains how students can communicate 
+with their instructors?","The video tutorial titled ""How to Communicate with Your Instructor"" explains how students can communicate with their instructors.","The video tutorial titled ""How to Communicate with Your Instructor"" explains how students can communicate with their instructors.",1
+25,Who developed the JUST Students mobile application?,"The JUST Students mobile application was developed by the JUST Foundation, a non-profit organization that supports students in developing countries.",The JUST Students mobile application was developed by the JUST Foundation.,0
+26,Which email services can be used with the Outlook mobile app?,"Outlook mobile app supports the following email services: G Suite, Microsoft Exchange, and POP3.","The following email services can be used with the Outlook mobile app: G Suite, Microsoft Exchange, and POP3.",0
+27,Which Microsoft Office files can students open using the Outlook mobile app?,"The following file types are supported: .msg, .eml, .oft, .oftx, .oftx, .oft, .oftx, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .","The following file types are supported by the Outlook mobile app: .msg, .eml, .pst, .oft, .pdf, .docx, .xlsx, .pptx, .xls, .doc, .ppt, .xls, .xlsx, .pptx, .docx, .pdf, .zip, .rar, .7z, .mp3, .mp4, .avi, .mov, .mpg, .wmv, .flv, .mpeg, .vob, .swf, .mpg, .m4v, .m4a, .ogg, .wav, .mp3, .flv, .mpeg, .vob, .swf",0
+28,What information does the JUST Students app provide to students?,"The JUST Students app provides students with information about their academic performance, grades, and other relevant data.","The app provides students with information about their academic performance, attendance, and other related data.",0
+29,"A student needs to learn how to use the Moodle mobile app for the first time and 
+how to submit an assignment. Where can the student find both tutorials?",The student can find the tutorials in the Moodle mobile app.,The student can find the tutorials in the Moodle mobile app.,1
+30,"What types of data may Microsoft Outlook collect and link to a user, according 
+to its App Store privacy section?","Microsoft Outlook collects and links the following data to a user: email addresses, calendar data, and contact information.","The App Store privacy section states that Microsoft Outlook may collect and link to a user's account the following types of data: 
+
+- The user's email address
+- The user's device ID
+- The user's device type
+- The user's location
+- The user's device language
+- The user's device model
+- The user's device operating system
+- The user's device serial number
+- The user's device hardware ID
+- The user's device identifier
+- The user's device network information
+- The user's device time zone
+- The user's device user agent
+- The user's device unique identifier
+- The user's device identifier
+- The user's device identifier
+- The user's device identifier",0

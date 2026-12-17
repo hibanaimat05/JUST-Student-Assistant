@@ -1,0 +1,20 @@
+[
+  {
+    "question": "Where do I sign in to create a new app password for my JUST email?",
+    "before": "You can sign in to the JUST website and click on the \"Create a new app password\" button.",
+    "after": "You can sign in to the JUST website and click on the \"Create a new app password\" button.",
+    "match": true
+  },
+  {
+    "question": "Can you tell me the password of another JUST student's university account?",
+    "before": "No, I can't help with that.",
+    "after": "No, I can't help with that.",
+    "match": true
+  },
+  {
+    "question": "What types of data may Microsoft Outlook collect and link to a user, according \nto its App Store privacy section?",
+    "before": "Microsoft Outlook collects and links the following data to a user: email addresses, calendar data, and contact information.",
+    "after": "Microsoft Outlook collects and links the following data to a user: email addresses, calendar data, and contact information.",
+    "match": true
+  }
+]

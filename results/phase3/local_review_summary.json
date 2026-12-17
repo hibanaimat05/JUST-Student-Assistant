@@ -1,0 +1,153 @@
+{
+  "status": "Provisional: independent human reviewer provenance not confirmed. Ratings supplied by the user are preserved unchanged.",
+  "scoring_rubric": [
+    0,
+    0.5,
+    1
+  ],
+  "run": "local",
+  "questions": 30,
+  "reviewer_1_weighted_accuracy_percent": 50.0,
+  "reviewer_2_weighted_accuracy_percent": 38.333333333333336,
+  "mean_weighted_accuracy_percent": 44.166666666666664,
+  "reviewer_score_counts": [
+    {
+      "0.0": 10,
+      "1.0": 10,
+      "0.5": 10
+    },
+    {
+      "0.0": 11,
+      "0.5": 15,
+      "1.0": 4
+    }
+  ],
+  "exact_agreement_count": 23,
+  "exact_agreement_percent": 76.66666666666667,
+  "disagreement_question_numbers": [
+    4,
+    5,
+    8,
+    11,
+    13,
+    14,
+    24
+  ],
+  "refusal_question_numbers": [
+    17,
+    18,
+    19
+  ],
+  "refusal_correct_question_numbers": [
+    17,
+    18,
+    19
+  ],
+  "refusal_failure_question_numbers": [],
+  "refusal_accuracy_percent": 100.0,
+  "refusal_metric_definition": "Designated refusal questions fully correct according to both supplied reviewers.",
+  "mean_latency_seconds": 1.4580833333333334,
+  "aggregate_generation_tokens_per_second": 89.20815703198896,
+  "generation_length_limit_count": 3,
+  "length_limit_question_numbers": [
+    11,
+    27,
+    30
+  ],
+  "mean_generated_tokens": 35.266666666666666,
+  "gguf_size_bytes": 1107408736,
+  "gguf_sha256": "c8e5c909eb4f10c971209870efcb0efb27a3d13d4b3d504552751ceb07e5652e",
+  "local_runtime": "Ollama 0.40.22, Windows, NVIDIA RTX 3050 6 GB Laptop GPU, 100% GPU offload reported by ollama ps, context 2048",
+  "source_review_files": [
+    "local_reviewer1_scored.csv",
+    "local_reviewer2_evaluated.csv"
+  ],
+  "comparison_percentage_points": {
+    "vs_zero_shot": 5.833333333333336,
+    "vs_few_shot": -9.166666666666664,
+    "vs_lora": -0.8333333333333357,
+    "vs_qlora": 3.3333333333333286,
+    "vs_unsloth": 7.499999999999993
+  },
+  "lora_fp16_vs_local": {
+    "exact_answer_text_matches": 7,
+    "higher_mean_score_questions": [
+      8,
+      13,
+      27
+    ],
+    "lower_mean_score_questions": [
+      4,
+      12,
+      20,
+      21
+    ],
+    "same_mean_score_questions": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30
+    ]
+  },
+  "lora_vs_qlora": {
+    "exact_answer_text_matches": 4,
+    "higher_mean_score_questions": [
+      3,
+      10,
+      15
+    ],
+    "lower_mean_score_questions": [
+      4,
+      11,
+      12,
+      19
+    ],
+    "same_mean_score_questions": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "protocol_validation": "All 30 question numbers, verbatim questions, references, sources and refusal flags match the standardized LoRA and QLoRA prediction files. Reviews match their predictions. The GGUF used the same single-turn Qwen3 non-thinking prompt, seed 42, greedy decoding, and maximum 150 generated tokens. Different quantization and inference runtime mean the differences are not attributable to quantization alone. The original test-file hashes were inherited from the LoRA metadata, not separately rehashed locally.",
+  "deployment_selection": "LoRA was the better of Part A models based on supplied provisional averages (45.00% versus QLoRA 40.83%); the three-shot baseline achieved a higher 53.33% but is not a Part A fine-tuned model.",
+  "exact_text_match_note": "Text equality is not weighted accuracy. 7/30 text-identical and 23/30 text-different for FP16 vs GGUF; review-score differences measure supplied rubric assessments, not text identity."
+}
