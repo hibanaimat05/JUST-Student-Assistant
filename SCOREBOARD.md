@@ -378,7 +378,7 @@ ID and all new measurements will be filled in when verified.
 | 3 | Qwen/Qwen3-1.7B + SFT | LoRA (16-bit base) | 45.00% (provisional) | 100% | 9.79 GB (reported) | 9.23 min |
 | 3 | Qwen/Qwen3-1.7B + SFT | QLoRA (4-bit NF4 base) | 40.83% (provisional) | 66.67% | 3.06 GiB | 3.19 min |
 | 3 | Qwen/Qwen3-1.7B + SFT | QLoRA with Unsloth | 36.67% (provisional) | 66.67% | 2.57 GiB | 1.71 min |
-| 3 | Best model, Q4_K_M GGUF on a laptop | Local deployment | Pending | Pending | — | — |
+| 3 | Qwen/Qwen3-1.7B + LoRA (Q4_K_M GGUF) | Local deployment (Ollama) | 44.17% (provisional) | 100% | — | — |
 
 ### Shared evaluation protocol for Phase 3
 
@@ -415,7 +415,7 @@ for the actual larger Phase 3 base model before filling those rows.
 - LoRA inference and review sheets: Completed.
 - QLoRA standardized inference and review sheets: Completed.
 - Unsloth training, inference and review sheets: Completed.
-- Local deployment evaluation: Pending.
+- Local deployment inference and review sheets: Completed (provisional).
 
 ### Phase 3 Evaluation Results
 
@@ -471,10 +471,35 @@ QLoRA and Unsloth correctly refused questions 17 and 18 but failed question 19.
 
 LoRA is selected for local deployment based on the provisional evaluation results.
 
-All five runs used the same 30 test questions and consistent decoding settings.
+All six runs used the same 30 test questions and consistent decoding settings.
 
 Scores use the 1 / 0.5 / 0 rubric.
 
 Results are provisional until independent human reviewer provenance is confirmed.
+### Local GGUF Deployment Results
+
+- Model: Qwen3-1.7B + LoRA.
+- Quantization: Q4_K_M.
+- Runtime: Ollama 0.40.22.
+- Hardware: Intel Core i7-13650HX, 16 GB RAM, NVIDIA RTX 3050 6 GB.
+- GGUF file size: 1.11 GB.
+- Test questions: 30.
+- Reviewer 1 accuracy: 50.00%.
+- Reviewer 2 accuracy: 38.33%.
+- Mean weighted accuracy: 44.17% (provisional).
+- Exact reviewer agreement: 76.67%.
+- Refusal accuracy: 100%.
+- Mean latency: 1.46 seconds.
+- Generation speed: 89.21 tokens/second.
+- GPU offload: 100%.
+
+Compared with FP16 LoRA, the local GGUF model scored
+0.83 percentage points lower. Seven answers were text-identical.
+
+Results remain provisional until independent human
+reviewer provenance is confirmed.
+
+Model repository:
+https://huggingface.co/just-student-assistant/JUST-Qwen-LoRA-GGUF
 
 Adapter training revisions were not recorded. Available model revisions and evaluation settings are documented in the metadata.
