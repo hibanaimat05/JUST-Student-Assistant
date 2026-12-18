@@ -302,7 +302,7 @@ See results/phase3/ for:
 
 ### Limitations
 
-- Memory estimates are retrospective and weights-only.
+- Memory estimates are retrospective and include weights and training state, following Chapter 2, slides 44-45. Activations are excluded.
 - GPU counts and software versions differed.
 - Loss normalization may differ between training runs.
 - The 30-question test set limits statistical conclusions.

@@ -6,13 +6,21 @@ Compared with FP16 LoRA, QLoRA reduced the recorded
 peak GPU memory from 9.79 to 3.06 GiB (68.75%)
 and training time from 9.23 to 3.19 minutes (65.39%).
 
-The idealized base-weight memory estimate decreased
-from 3.20 to 0.80 GiB, a theoretical reduction of 75%.
+Using Chapter 2, slides 44-45, the estimated memory
+before activations decreased from 3.30 GiB to
+0.90 GiB, a theoretical reduction of 72.83%.
 
-The estimates were calculated retrospectively and
-exclude activations, gradients, optimizer states,
-and quantization overhead. Different GPU counts
-also limit the fairness of the comparison.
+The estimate includes frozen base weights and
+adapter training state, including gradients and
+optimizer states under the course approximation.
+
+Measured peaks exceed these estimates because of
+activations, temporary buffers, quantization overhead
+and other runtime costs.
+
+The estimates were reconstructed retrospectively.
+Different GPU counts also limit the fairness of
+the measured comparison.
 
 ## 2. Effect of quantization on answer quality
 

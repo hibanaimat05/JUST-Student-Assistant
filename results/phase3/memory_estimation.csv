@@ -1,4 +1,5 @@
-Method,Estimated base weights GiB,Estimated FP16 adapter GiB,Measured peak GPU memory GiB,Estimate scope,Estimate timing
-LoRA FP16,3.2048206329345703,0.011962890625,9.79,Idealized weights only,Retrospective
-QLoRA NF4,0.8012051582336426,0.011962890625,3.0592,Idealized weights only,Retrospective
-Unsloth QLoRA,0.8012051582336426,0.011962890625,2.5663,Idealized weights only,Retrospective
+method,base_parameters,trainable_parameters,base_weights_GB,training_state_GB,estimated_total_GB,estimated_total_GiB,measured_peak_GiB,measured_minus_estimate_GiB,source,estimate_timing,activations_included
+Full Fine-tuning,1720574976,1720574976,3.441149952,24.088049664,27.529199616,25.638565063476562,,,"Chapter 2, slides 44-45",Retrospective,False
+LoRA FP16,1720574976,6422528,3.441149952,0.102760448,3.5439104,3.3005237579345703,9.79,6.489476242065429,"Chapter 2, slides 44-45",Retrospective,False
+QLoRA NF4,1720574976,6422528,0.860287488,0.102760448,0.963047936,0.8969082832336426,3.059169292449951,2.1622610092163086,"Chapter 2, slides 44-45",Retrospective,False
+Unsloth QLoRA,1720574976,6422528,0.860287488,0.102760448,0.963047936,0.8969082832336426,2.5662574768066406,1.669349193572998,"Chapter 2, slides 44-45",Retrospective,False
