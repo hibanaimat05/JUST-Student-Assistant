@@ -51,7 +51,7 @@ percentage points.
 However, the larger 3-shot baseline achieved
 53.33%, outperforming every fine-tuned model.
 
-With only 30 questions and provisional Phase 3
+With only 30 questions and independently reviewed Phase 3
 ratings, statistical significance cannot be assumed.
 
 ## 4. Which model would we ship?
@@ -82,6 +82,4 @@ Differences in software versions and possible
 loss normalization prevent a definitive conclusion
 about optimization quality.
 
-All Phase 3 accuracy results remain provisional
-until independent human reviewer provenance
-is confirmed.
+All Phase 3 accuracy results are based on two independent human reviewers, as confirmed by the team.

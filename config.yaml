@@ -72,4 +72,4 @@ phase3:
   - Original QLoRA training notebook unavailable.
   - Shared training settings are intended reconstruction settings.
   - Exact QLoRA and Unsloth batch settings require verification.
-  - Phase 3 human reviewer provenance remains unconfirmed.
+  - Phase 3 independent human evaluation confirmed by the team.

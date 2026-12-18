@@ -373,12 +373,12 @@ ID and all new measurements will be filled in when verified.
 | 2 | Qwen2.5-0.5B-Instruct, base | No training | 30.00% | Not reported | — | — |
 | 2 | Qwen2.5-0.5B-Instruct, CPT | Phase 2 CPT adapter | 28.33% | Not reported | Not recorded | Not recorded |
 | 2 | Qwen2.5-0.5B-Instruct, SFT | Phase 2 SFT adapter | 31.67% | Not reported | Not recorded | Not recorded |
-| 3 | Qwen/Qwen3-1.7B, Zero-shot | No training | 38.33% (provisional) | 100% | — | — |
-| 3 | Qwen/Qwen3-1.7B, 3-shot | No training | 53.33% (provisional) | 100% | — | — |
-| 3 | Qwen/Qwen3-1.7B + SFT | LoRA (16-bit base) | 45.00% (provisional) | 100% | 9.79 GB (reported) | 9.23 min |
-| 3 | Qwen/Qwen3-1.7B + SFT | QLoRA (4-bit NF4 base) | 40.83% (provisional) | 66.67% | 3.06 GiB | 3.19 min |
-| 3 | Qwen/Qwen3-1.7B + SFT | QLoRA with Unsloth | 36.67% (provisional) | 66.67% | 2.57 GiB | 1.71 min |
-| 3 | Qwen/Qwen3-1.7B + LoRA (Q4_K_M GGUF) | Local deployment (Ollama) | 44.17% (provisional) | 100% | — | — |
+| 3 | Qwen/Qwen3-1.7B, Zero-shot | No training | 38.33% | 100% | — | — |
+| 3 | Qwen/Qwen3-1.7B, 3-shot | No training | 53.33% | 100% | — | — |
+| 3 | Qwen/Qwen3-1.7B + SFT | LoRA (16-bit base) | 45.00% | 100% | 9.79 GB (reported) | 9.23 min |
+| 3 | Qwen/Qwen3-1.7B + SFT | QLoRA (4-bit NF4 base) | 40.83% | 66.67% | 3.06 GiB | 3.19 min |
+| 3 | Qwen/Qwen3-1.7B + SFT | QLoRA with Unsloth | 36.67% | 66.67% | 2.57 GiB | 1.71 min |
+| 3 | Qwen/Qwen3-1.7B + LoRA (Q4_K_M GGUF) | Local deployment (Ollama) | 44.17% | 100% | — | — |
 
 ### Shared evaluation protocol for Phase 3
 
@@ -415,7 +415,7 @@ for the actual larger Phase 3 base model before filling those rows.
 - LoRA inference and review sheets: Completed.
 - QLoRA standardized inference and review sheets: Completed.
 - Unsloth training, inference and review sheets: Completed.
-- Local deployment inference and review sheets: Completed (provisional).
+- Local deployment inference and independent human review sheets: Completed.
 
 ### Phase 3 Evaluation Results
 
@@ -469,13 +469,13 @@ Training configurations and software environments differed, so resource comparis
 
 QLoRA and Unsloth correctly refused questions 17 and 18 but failed question 19.
 
-LoRA is selected for local deployment based on the provisional evaluation results.
+LoRA is selected for local deployment based on the independent human evaluation results.
 
 All six runs used the same 30 test questions and consistent decoding settings.
 
 Scores use the 1 / 0.5 / 0 rubric.
 
-Results are provisional until independent human reviewer provenance is confirmed.
+Independent human evaluation was confirmed by the team.
 ### Local GGUF Deployment Results
 
 - Model: Qwen3-1.7B + LoRA.
@@ -486,7 +486,7 @@ Results are provisional until independent human reviewer provenance is confirmed
 - Test questions: 30.
 - Reviewer 1 accuracy: 50.00%.
 - Reviewer 2 accuracy: 38.33%.
-- Mean weighted accuracy: 44.17% (provisional).
+- Mean weighted accuracy: 44.17%.
 - Exact reviewer agreement: 76.67%.
 - Refusal accuracy: 100%.
 - Mean latency: 1.46 seconds.
@@ -496,8 +496,7 @@ Results are provisional until independent human reviewer provenance is confirmed
 Compared with FP16 LoRA, the local GGUF model scored
 0.83 percentage points lower. Seven answers were text-identical.
 
-Results remain provisional until independent human
-reviewer provenance is confirmed.
+Results are based on two independent human reviewers, as confirmed by the team.
 
 Model repository:
 https://huggingface.co/just-student-assistant/JUST-Qwen-LoRA-GGUF

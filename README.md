@@ -229,8 +229,7 @@ aggregate GPU memory. GPU counts differed across runs.
 | Unsloth QLoRA | 36.67% | 66.67% |
 | Local GGUF | 44.17% | 100% |
 
-All Phase 3 scores remain provisional pending
-confirmation of independent human reviewer provenance.
+Phase 3 scores are based on two independent human reviewers, as confirmed by the team.
 
 See SCOREBOARD.md for the complete historical results.
 
@@ -307,7 +306,7 @@ See results/phase3/ for:
 - Loss normalization may differ between training runs.
 - The 30-question test set limits statistical conclusions.
 - Reconstructed training scripts require runtime validation.
-- Independent Phase 3 reviewer provenance requires confirmation.
+- Independent human evaluation was confirmed by the team.
 
 The GGUF model is suitable for a local demonstration,
 but its factual accuracy does not justify unrestricted
