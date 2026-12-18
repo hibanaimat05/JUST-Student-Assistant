@@ -1,0 +1,4 @@
+Method,Estimated base weights GiB,Estimated FP16 adapter GiB,Measured peak GPU memory GiB,Estimate scope,Estimate timing
+LoRA FP16,3.2048206329345703,0.011962890625,9.79,Idealized weights only,Retrospective
+QLoRA NF4,0.8012051582336426,0.011962890625,3.0592,Idealized weights only,Retrospective
+Unsloth QLoRA,0.8012051582336426,0.011962890625,2.5663,Idealized weights only,Retrospective

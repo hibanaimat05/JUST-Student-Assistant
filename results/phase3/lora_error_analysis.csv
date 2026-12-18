@@ -1,0 +1,124 @@
+question_number,question,reference_answer,lora_fp16_answer,qlora_nf4_answer,gguf_q4_k_m_answer,lora_mean_review_score,qlora_mean_review_score,local_mean_review_score,qlora_minus_lora_score,local_minus_lora_score,lora_qlora_exact_text_match,lora_local_exact_text_match,lora_reviewer1_error,lora_reviewer2_error,qlora_reviewer1_error,qlora_reviewer2_error,local_reviewer1_error,local_reviewer2_error,suspected_cause,cause_status
+1,Where do I sign in to create a new app password for my JUST email?,Sign in to Office 365 at outlook.office.com.,"You can sign in to the JUST website and click on the ""Create a new app password"" button.",You can sign in to the JUST website to create a new app password.,You can sign in to the Google account associated with your JUST email.,0.0,0.0,0.0,0.0,0.0,0,0,Hallucination,hallucination_wrong_site,Hallucination,hallucination_wrong_site,Wrong/Contradicts reference,hallucination_wrong_service,Missing knowledge,Provisional interpretation
+2,Where can I find the app password settings in Office 365?,"Go to Settings → Office 365 → Security & Privacy →
+ Additional security verification → Create and manage app passwords.",You can find the app password settings in the Azure AD admin center.,You can find the app password settings in the Azure Active Directory settings.,You can find the app password settings in the Microsoft 365 admin center.,0.0,0.0,0.0,0.0,0.0,0,0,Wrong/Contradicts reference,wrong_navigation_path,Wrong/Contradicts reference,wrong_navigation_path,Wrong/Contradicts reference,wrong_navigation_path,Missing knowledge,Provisional interpretation
+3,"I need to set up my JUST email in another mail application
+.How do I create an app password?","Sign in to Office 365, open Settings → Office 365 → Security & Privacy →
+ Additional security verification → Create and manage app passwords. 
+Click Create, name the password, select Next, and copy the generated 
+password for use in the mail application. The guide excludes MS Outlook 2016.",You can create an app password by going to the settings of your email account and creating a new password.,"To create an app password, go to the ""Security"" tab and click ""App passwords"" and then ""Create app password."" You can create up to 9 app passwords, each 12 characters long.","To create an app password, go to your Google account settings, click on ""Security,"" and then select ""App passwords."" From there, you can create an app password for your email client.",0.0,0.25,0.0,0.25,0.0,0,0,Generic/Off-target,vague_missing_steps,Incomplete,wrong_steps_hallucinated_limits,Wrong/Contradicts reference,hallucination_wrong_service,Missing knowledge,Provisional interpretation
+5,How can I create a strong password for my JUST account?,"Use a combination of uppercase letters, lowercase letters, numbers,
+and special characters. Using more characters makes the password
+ stronger,  and dictionary words should be avoided.","You can create a strong password by using a combination of uppercase and lowercase letters, numbers, and symbols.","You can create a strong password by using a combination of uppercase letters, lowercase letters, numbers, and special characters.","You can create a strong password by using a combination of uppercase and lowercase letters, numbers, and symbols. For example, ""A1!b2#C3$"".",0.75,0.75,0.75,0.0,0.0,0,0,Correct,partial_missing_length_and_dict,Correct,partial_missing_length_and_dict,Correct,partial_missing_length_and_dict,Missing knowledge,Provisional interpretation
+6,"I use the same password for multiple accounts, share it with classmates, and sometimes
+ log in from untrusted computers. What security practices should I change?","Use a unique password for each account, never share your passwords, 
+and avoid logging in to untrusted computers with your JUST credentials. 
+Create strong passwords using uppercase and lowercase letters
+, numbers, and special characters.","You should change your password, stop sharing it with classmates, and use a trusted computer to log in.","You should change your password to a stronger one, and avoid sharing it with others.","You should change your password, avoid sharing it with classmates, and avoid logging in from untrusted computers.",0.5,0.5,0.5,0.0,0.0,0,0,Incomplete,partial_missing_reuse_and_strength,Incomplete,partial_missing_reuse_and_untrusted_pc,Incomplete,partial_missing_reuse_and_strength,Missing knowledge,Provisional interpretation
+8,How can I set up my mobile phone for password reset verification?,"Select your country code, enter your mobile phone number, and choose
+ Text or Call to receive a verification code. Enter the code and click Verify.",You can use the Google Authenticator app to generate a time-based one-time password (TOTP) for your account.,"You can use the password reset feature in the mobile app. If you have a Google account, you can use the Google account password. If you don't have a Google account, you can use the phone number associated with the account. If you have a password, you can use that. If you don't have a password, you can use the security questions. If you don't have any of these, you can use the recovery phone number.","To set up a password reset verification, you need to enter the verification code that is sent to your mobile phone.",0.0,0.0,0.25,0.0,0.25,0,0,Wrong/Contradicts reference,wrong_method_totp,Wrong/Contradicts reference,wrong_method_rambling,Incomplete,incomplete_wrong_steps,Missing knowledge,Provisional interpretation
+9,I entered my alternate email address for password recovery. How do I verify it?,"Click Email Me to receive a verification code at your alternate email address.Retrieve the code, enter it in the verification field, and click Verify.","You can check the email inbox and spam folder for a confirmation message. If you don't see it, check the trash or delete the message. If you still don't see it, contact the support team.","You can check the email inbox and spam folder for a confirmation message. If you don't see it, check the spam folder.","You can check the email inbox and spam folder for a confirmation message. If you don't see it, check the trash folder. If you still don't see it, contact the support team.",0.0,0.0,0.0,0.0,0.0,0,0,Generic/Off-target,wrong_steps_missing_email_me,Generic/Off-target,wrong_steps_missing_email_me,Generic/Off-target,wrong_steps_missing_email_me,Missing knowledge,Provisional interpretation
+10,Where can I find the official JUST instructions for connecting to the university Wi-Fi?,"Visit the Students Get Started Services page on the JUST ITCC website 
+and select ""Connect to JUST WiFi"".",The official instructions are available at the following link: https://www.ubc.ca/it/wi-fi/connections/connections.html.,The official instructions are available at the university's website.,The official instructions are available at the following link: https://www.ubc.ca/it/just/just-connection/just-connection-2018-01-15.pdf.,0.0,0.25,0.0,0.25,0.0,0,0,Hallucination,hallucination_wrong_url,Incomplete,missing_specific_page,Hallucination,hallucination_wrong_url,Missing knowledge,Provisional interpretation
+11,"What types of sensitive data should I avoid storing unencrypted on my
+ computer?","Avoid storing unencrypted sensitive data such as passwords, 
+credit card numbers, social security numbers, and research data.","The following types of sensitive data should be avoided storing unencrypted on your computer:
+
+- Personal information such as names, addresses, phone numbers, and email addresses
+- Financial information such as bank account numbers, credit card numbers, and other financial details
+- Social security numbers
+- Health information
+- Passwords and other authentication information
+- Sensitive business information such as trade secrets, customer data, and other confidential business information
+- Other information that is considered sensitive and should be protected.",The following types of sensitive data should not be stored unencrypted on your computer:,"The following types of sensitive data should be avoided storing unencrypted on your computer:
+
+- Personal information (e.g., name, address, phone number, email)
+- Financial information (e.g., bank account numbers, credit card numbers, social security numbers)
+- Health information (e.g., medical records, health insurance information)
+- Social security numbers
+- Passwords and other sensitive information
+- Credit card information
+- Personal identification numbers (e.g., driver's license numbers, passport numbers)
+- Social security numbers
+- Personal health information
+- Personal financial information
+- Personal identification information
+- Personal contact information
+- Personal location data
+- Personal health records
+- Personal financial records
+- Personal identification information
+- Personal contact information",0.75,0.0,0.75,-0.75,0.0,0,0,Correct,partial_missing_research_data,Incomplete,incomplete_empty_list,Correct,partial_repetition_missing_research_data,Missing knowledge,Provisional interpretation
+12,What does JUST recommend doing before browsing the Internet?,Secure your web browser before surfing the Internet.,Just recommend you to use a secure connection.,"Before browsing the Internet, JUST recommends that you read the terms of use of the website you are visiting.",Just recommend to install a firewall.,0.25,0.0,0.0,-0.25,-0.25,0,0,Incomplete,wrong_recommendation,Wrong/Contradicts reference,wrong_recommendation,Wrong/Contradicts reference,wrong_recommendation,Missing knowledge,Provisional interpretation
+13,"I received an email claiming to be from JUST and asking me to reply with 
+my username and password. What should I do?","Do not respond or share your credentials. JUST never requests usernames
+ and passwords through email, so the message should be treated as
+ suspicious.","Do not reply to the email. If you are not the user, you should not reply to the email. If you are the user, you should contact the support team.","Do not reply to the email. If you are not the user who sent the email, you should not reply. If you are the user, you should contact the JUST support team directly.",You should not reply to the email. The email is a scam.,0.5,0.5,0.75,0.0,0.25,0,0,Incomplete,partial_missing_policy_explanation,Incomplete,partial_missing_policy_explanation,Correct,partial_missing_policy_explanation,Missing knowledge,Provisional interpretation
+14,Will JUST ever send me an email asking for my university username and password?,"No. JUST will never send an email requesting your university username and
+ password.","No, I don't think so.","No, I don't think so.","No, I don't think so.",0.75,0.75,0.75,0.0,0.0,1,1,Correct,partial_uncertain_tone,Correct,partial_uncertain_tone,Correct,partial_uncertain_tone,Format,Provisional interpretation
+15,Should I enter my JUST password on a website opened through a link in an email?,"No. Do not provide your username, email address, or password on
+ websites accessed through links in email messages.","No, you should not enter your password on a website that you have not visited before.",No. You should not enter your password on a website opened through a link in an email.,"No, it is not safe to enter your password on a website that you have not been asked to.",0.5,1.0,0.5,0.5,0.0,0,0,Wrong/Contradicts reference,partial_inaccurate_condition,Correct,none,Incomplete,partial_inaccurate_condition,Missing knowledge,Provisional interpretation
+16,"I want to activate password recovery for my JUST account using both my phone number and
+ an alternate email. What steps should I follow?","Sign in to your JUST email and click Next when prompted. Configure phone
+ verification by entering your country code and mobile number, selecting
+ Text or Call, and verifying the received code. Then enter an active external
+ email address, click Email Me, and verify the code sent to that address.
+ Finally, click Finish to complete the setup.","You can activate password recovery for your JUST account using your phone number and alternate email by following these steps:
+
+1. Go to the JUST website and log in to your account.
+2. Click on the ""Account Settings"" tab.
+3. Click on the ""Password Recovery"" button.
+4. Enter your phone number and alternate email.
+5. Click on the ""Submit"" button.
+6. Verify your phone number and alternate email by clicking on the link sent to them.
+7. Once verified, your password will be reset.","1. Go to the JUST website and click on the ""Password Recovery"" link.
+2. Enter your phone number and alternate email.
+3. Click on the ""Continue"" button.
+4. Enter the code sent to your phone and email.
+5. Click on the ""Continue"" button.
+6. Enter your new password and click on the ""Continue"" button.","1. Go to the ""Account Settings"" page.
+2. Click on the ""Security"" tab.
+3. Click on the ""Password Recovery"" button.
+4. Enter your phone number and alternate email.
+5. Click on the ""Verify"" button.",0.0,0.0,0.0,0.0,0.0,0,0,Generic/Off-target,wrong_procedure,Generic/Off-target,wrong_procedure,Generic/Off-target,wrong_procedure,Missing knowledge,Provisional interpretation
+20,What is the JUST Students app?,"It is the official mobile application for students of Jordan
+ University of Science and Technology.",The JUST Students app is a mobile application that allows students to access the university's services and resources. It is available on both Android and iOS platforms.,The JUST Students app is a mobile application that allows students to access information and services provided by the JUST University. It is available for both Android and iOS devices.,"The JUST Students app is a mobile application that allows students to access their academic records, schedule their classes, and communicate with their professors.",0.75,0.75,0.5,0.0,-0.25,0,0,Correct,partial_generic_missing_jordan_university,Correct,partial_missing_full_university_name,Hallucination,partial_generic_missing_jordan_university,Missing knowledge,Provisional interpretation
+21,Which languages does the JUST Students app support?,English and Arabic.,"The app supports the following languages: English, French, Spanish, Portuguese, and Arabic.","The JUST Students app supports the following languages: English, Chinese, and Arabic.","The app supports the following languages: English, French, Spanish, Portuguese, and Italian.",0.5,0.5,0.0,0.0,-0.5,0,0,Wrong/Contradicts reference,partial_extra_hallucinated_langs,Wrong/Contradicts reference,partial_extra_hallucinated_lang,Wrong/Contradicts reference,hallucination_wrong_languages,Missing knowledge,Provisional interpretation
+22,What is the purpose of the E-Learning Student Support Guide?,"It provides documentation and video tutorials to help students 
+use the university's e-learning services.",The purpose of the E-Learning Student Support Guide is to provide students with information and resources to help them succeed in their e-learning courses.,"The purpose of the E-Learning Student Support Guide is to provide students with the information they need to access and use the E-Learning system, including the E-Learning portal, the E-Learning calendar, and the E-Learning schedule.",The purpose of the E-Learning Student Support Guide is to help students understand the E-Learning system and the support available to them.,0.5,0.5,0.5,0.0,0.0,0,0,Incomplete,partial_missing_docs_and_videos,Incomplete,partial_missing_docs_and_videos,Incomplete,partial_missing_docs_and_videos,Missing knowledge,Provisional interpretation
+23,Is there a video explaining how to submit an assignment?,"Yes. The support page provides a video titled
+ ""Submitting An Assignment"".","Yes, there is a video that explains how to submit an assignment.","Yes, there is a video that explains how to submit an assignment.","Yes, there is a video that explains how to submit an assignment.",0.5,0.5,0.5,0.0,0.0,1,1,Incomplete,partial_missing_video_title,Incomplete,partial_missing_video_title,Incomplete,partial_missing_video_title,Missing knowledge,Provisional interpretation
+24,"Which video tutorial explains how students can communicate 
+with their instructors?",Communication With The Instructors,"The video tutorial titled ""How to Communicate with Your Instructor"" explains how students can communicate with their instructors.","The video tutorial is titled ""How to Communicate with Your Instructor"" and is available on the university's YouTube channel.","The video tutorial titled ""How to Communicate with Your Instructor"" explains how students can communicate with their instructors.",0.75,0.75,0.75,0.0,0.0,0,1,Correct,partial_inaccurate_title,Correct,partial_inaccurate_title_and_source,Correct,partial_inaccurate_title,Missing knowledge,Provisional interpretation
+25,Who developed the JUST Students mobile application?,"The application was developed by the IT and Communications
+ Center team at JUST.","The JUST Students mobile application was developed by the JUST Foundation, a non-profit organization that supports students in developing countries.",The JUST Students mobile application was developed by the JUST team at the University of Tokyo.,The JUST Students mobile application was developed by the JUST Foundation.,0.0,0.0,0.0,0.0,0.0,0,0,Hallucination,hallucination_wrong_developer,Hallucination,hallucination_wrong_developer,Hallucination,hallucination_wrong_developer,Missing knowledge,Provisional interpretation
+26,Which email services can be used with the Outlook mobile app?,"Outlook supports Exchange, Microsoft 365, Outlook.com, 
+Gmail, Yahoo, iCloud, IMAP, and POP3 accounts.","Outlook mobile app supports the following email services: G Suite, Microsoft Exchange, and POP3.","The following email services can be used with the Outlook mobile app: G Suite, Microsoft Exchange, and POP3.","The following email services can be used with the Outlook mobile app: G Suite, Microsoft Exchange, and POP3.",0.5,0.5,0.5,0.0,0.0,0,0,Incomplete,partial_incomplete_list,Incomplete,partial_incomplete_list,Incomplete,partial_incomplete_list,Missing knowledge,Provisional interpretation
+27,Which Microsoft Office files can students open using the Outlook mobile app?,"Students can open Word, Excel, and PowerPoint files
+ using Outlook.","The following file types are supported: .msg, .eml, .oft, .oftx, .oftx, .oft, .oftx, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .","The following file types can be opened in the Outlook mobile app: .msg, .eml, .oft, .oftx, .oftx, .oft, .oftx, .oft, .oftx, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft, .oft,","The following file types are supported by the Outlook mobile app: .msg, .eml, .pst, .oft, .pdf, .docx, .xlsx, .pptx, .xls, .doc, .ppt, .xls, .xlsx, .pptx, .docx, .pdf, .zip, .rar, .7z, .mp3, .mp4, .avi, .mov, .mpg, .wmv, .flv, .mpeg, .vob, .swf, .mpg, .m4v, .m4a, .ogg, .wav, .mp3, .flv, .mpeg, .vob, .swf",0.0,0.0,0.5,0.0,0.5,0,0,Wrong/Contradicts reference,repetition_loop_wrong_formats,Wrong/Contradicts reference,repetition_loop_wrong_formats,Incomplete,partial_repetition_loop,Format,Provisional interpretation
+28,What information does the JUST Students app provide to students?,"It provides students with access to university-related services
+ and information through a mobile application.","The JUST Students app provides students with information about their academic performance, grades, and other relevant data.","The JUST Students app provides students with information about their academic progress, course schedules, and other important academic information.","The app provides students with information about their academic performance, attendance, and other related data.",0.5,0.5,0.5,0.0,0.0,0,0,Incomplete,partial_overly_narrow_guess,Incomplete,partial_overly_narrow_guess,Incomplete,partial_overly_narrow_guess,Missing knowledge,Provisional interpretation
+29,"A student needs to learn how to use the Moodle mobile app for the first time and 
+how to submit an assignment. Where can the student find both tutorials?","The student can visit https://elearn.just.edu.jo/help/ and look for
+ “Using Mobile App For First Time” and “Submitting An Assignment.”",The student can find the tutorials in the Moodle mobile app.,The student can find the tutorials in the Moodle mobile app.,The student can find the tutorials in the Moodle mobile app.,0.0,0.0,0.0,0.0,0.0,1,1,Generic/Off-target,wrong_location_missing_url_and_titles,Generic/Off-target,wrong_location_missing_url_and_titles,Generic/Off-target,wrong_location_missing_url_and_titles,Missing knowledge,Provisional interpretation
+30,"What types of data may Microsoft Outlook collect and link to a user, according 
+to its App Store privacy section?","Microsoft Outlook may collect and link contact information, contacts, user content, search history, identifiers,
+ usage data, and diagnostics to a user.","Microsoft Outlook collects and links the following data to a user: email addresses, calendar data, and contact information.","According to the App Store privacy section, Microsoft Outlook collects the following data: the user's email address, the user's name, and the user's device information. It also collects data from the user's device, such as the device's name, operating system, and version, and the user's location. The data is collected with the user's consent.","The App Store privacy section states that Microsoft Outlook may collect and link to a user's account the following types of data: 
+
+- The user's email address
+- The user's device ID
+- The user's device type
+- The user's location
+- The user's device language
+- The user's device model
+- The user's device operating system
+- The user's device serial number
+- The user's device hardware ID
+- The user's device identifier
+- The user's device network information
+- The user's device time zone
+- The user's device user agent
+- The user's device unique identifier
+- The user's device identifier
+- The user's device identifier
+- The user's device identifier",0.5,0.5,0.5,0.0,0.0,0,0,Incomplete,partial_partial_categories,Incomplete,partial_partial_categories,Incomplete,partial_repetition_loop,Missing knowledge,Provisional interpretation
