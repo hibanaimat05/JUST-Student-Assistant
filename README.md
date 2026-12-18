@@ -1,5 +1,7 @@
 # JUST Student Assistant
+## Project Demo Video
 
+[Watch the JUST Student Assistant Demo](https://drive.google.com/file/d/1jQEZBv0Bw7cW_PjUGWeR-McdIYzG9SKZ/view?usp=sharing)
 ## 1. Project Overview
 
 JUST Student Assistant is an AI-powered assistant designed to help students at Jordan University of Science and Technology (JUST) access university information.
