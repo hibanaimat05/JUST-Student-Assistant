@@ -191,3 +191,139 @@ These are historical experiments and are not the selected Qwen model.
 ## 12. Institution
 
 Jordan University of Science and Technology (JUST)
+
+## 13. Phase 3: Parameter-Efficient Fine-Tuning
+
+### Model and Training
+
+- Base model: Qwen/Qwen3-1.7B.
+- Dataset: 304 original SFT question-answer pairs.
+- Training/validation split: 273/31.
+- Methods: FP16 LoRA, NF4 QLoRA, Unsloth QLoRA.
+- LoRA rank: 16; alpha: 32; dropout: 0.05.
+- Target modules: q_proj, k_proj, v_proj, o_proj.
+- Trainable parameters: 6,422,528.
+- Optimizer steps: 27 per recorded run.
+- Native Qwen3 chat template with thinking disabled.
+- Assistant-only loss.
+
+### Training Cost
+
+| Method | GPU memory (GiB) | Time (min) | Adapter (MiB) |
+|---|---:|---:|---:|
+| LoRA | 9.79 | 9.23 | 35.43 |
+| QLoRA | 3.06 | 3.19 | 35.44 |
+| Unsloth | 2.57 | 1.71 | 35.44 |
+
+Memory figures are recorded per-device peaks, not
+aggregate GPU memory. GPU counts differed across runs.
+
+### Evaluation Results
+
+| Method | Accuracy | Refusal accuracy |
+|---|---:|---:|
+| Zero-shot | 38.33% | 100% |
+| 3-shot | 53.33% | 100% |
+| LoRA FP16 | 45.00% | 100% |
+| QLoRA NF4 | 40.83% | 66.67% |
+| Unsloth QLoRA | 36.67% | 66.67% |
+| Local GGUF | 44.17% | 100% |
+
+All Phase 3 scores remain provisional pending
+confirmation of independent human reviewer provenance.
+
+See SCOREBOARD.md for the complete historical results.
+
+### Hugging Face Models
+
+Private team repositories:
+
+- [LoRA](https://huggingface.co/just-student-assistant/JUST-Qwen-LoRA)
+- [QLoRA](https://huggingface.co/just-student-assistant/JUST-Qwen-QLoRA)
+- [GGUF](https://huggingface.co/just-student-assistant/JUST-Qwen-LoRA-GGUF)
+
+### Reproduction
+
+Inspect the available training arguments:
+
+    python train_lora.py --help
+    python train_unsloth.py --help
+
+The --four-bit flag selects standard NF4 QLoRA.
+Specify the maximum sequence length, batch size,
+gradient accumulation and output directory explicitly.
+
+The training scripts are reconstructed entry points.
+They have passed syntax checks but have not been
+validated through a complete reproduction run.
+
+Original QLoRA notebook and exact batch settings
+were unavailable during reconstruction.
+
+For inference and evaluation:
+
+    python score.py phase3-generate --help
+    python score.py phase3-score --help
+    python score.py phase3-compare --help
+
+### Local Deployment
+
+Download JUST-LoRA-Q4_K_M.gguf from the private
+Hugging Face repository and place it beside Modelfile.
+
+    ollama create just-model -f Modelfile
+    ollama run just-model --verbose
+
+To evaluate on the laptop:
+
+    python score.py phase3-generate --backend local --checkpoint just-model --run local_reproduction
+
+Recorded laptop:
+- Intel Core i7-13650HX.
+- 16 GB RAM.
+- NVIDIA RTX 3050, 6 GB.
+- Ollama runtime.
+- GGUF size: approximately 1.11 GB.
+- Recorded speed: 89.21 tokens/second.
+
+### Phase 3 Results and Analysis
+
+See results/phase3/ for:
+
+- Model predictions and reviewer sheets.
+- Training logs and cost_comparison.csv.
+- training_loss_curves.png.
+- validation_loss_comparison.png.
+- memory_estimation.csv.
+- lora_error_analysis.csv.
+- Pairwise answer differences.
+- reflection.md.
+- Local deployment metrics.
+
+### Limitations
+
+- Memory estimates are retrospective and weights-only.
+- GPU counts and software versions differed.
+- Loss normalization may differ between training runs.
+- The 30-question test set limits statistical conclusions.
+- Reconstructed training scripts require runtime validation.
+- Independent Phase 3 reviewer provenance requires confirmation.
+
+The GGUF model is suitable for a local demonstration,
+but its factual accuracy does not justify unrestricted
+production deployment.
+
+### Model Weight Storage
+
+Model weights are stored outside the final Git working tree.
+
+Phase 2 CPT and SFT backups:
+https://huggingface.co/just-student-assistant/JUST-Phase2-Backup
+
+The private backup archive was verified using SHA256.
+Restore the adapter directories under results/ when needed.
+
+Phase 3 adapters and GGUF are available through the
+private Hugging Face repositories listed above.
+
+Historical Git commits and the phase-2 tag are preserved.

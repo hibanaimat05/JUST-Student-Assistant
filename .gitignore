@@ -15,3 +15,16 @@ results/qwen_sft_model/checkpoint-*/
 
 # Kaggle temporary files
 .ipynb_checkpoints/
+
+
+# Model weights and deployment artifacts
+*.safetensors
+*.gguf
+*.pt
+*.pth
+pytorch_model*.bin
+phase3_conversion/
+
+# Credentials
+.env
+.env.*

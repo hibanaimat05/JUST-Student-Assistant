@@ -1,26 +1,75 @@
-# JUST Student Assistant Configuration
-
 project:
-  name: "JUST Student Assistant"
-
+  name: JUST Student Assistant
 paths:
-  cpt_data: "data/split_90_10/train"
-  sft_data: "data/sft_final.jsonl"
-  test_data: "data/tests/test_questions.csv"
-  loss_curves: "results/loss_curves"
-  model_results: "results/model_results"
-
+  cpt_data: data/split_90_10/train
+  sft_data: data/sft_final.jsonl
+  test_data: data/tests/test_questions.csv
+  loss_curves: results/loss_curves
+  model_results: results/model_results
 model:
-  name: "Qwen/Qwen2.5-0.5B-Instruct"
-
+  name: Qwen/Qwen2.5-0.5B-Instruct
 cpt:
   enabled: true
-  output_dir: "results/qwen_cpt_model"
-
+  output_dir: results/qwen_cpt_model
 sft:
   enabled: true
-  output_dir: "results/qwen_sft_model"
-
+  output_dir: results/qwen_sft_model
 evaluation:
-  test_file: "data/tests/test_questions.csv"
-  output_dir: "results/model_results"
+  test_file: data/tests/test_questions.csv
+  output_dir: results/model_results
+phase3:
+  model: Qwen/Qwen3-1.7B
+  data: data/sft_final.jsonl
+  seed: 42
+  validation_fraction: 0.1
+  train_samples: 273
+  validation_samples: 31
+  enable_thinking: false
+  assistant_only_loss: true
+  adapter:
+    rank: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+  training:
+    epochs: 3
+    learning_rate: 0.0002
+    warmup_steps: 5
+    optimizer_steps: 27
+    logging_steps: 5
+    eval_steps: 25
+  lora:
+    precision: fp16
+    active_gpus: 2
+    per_device_train_batch_size: 1
+    gradient_accumulation_steps: 16
+    effective_batch_size: 32
+    hf_repo: just-student-assistant/JUST-Qwen-LoRA
+  qlora:
+    load_in_4bit: true
+    quant_type: nf4
+    compute_dtype: float16
+    active_gpus: 1
+    hf_repo: just-student-assistant/JUST-Qwen-QLoRA
+  unsloth:
+    load_in_4bit: true
+    active_gpus: 1
+  evaluation:
+    temperature: 0
+    max_new_tokens: 150
+    test_questions: 30
+    test_file: data/tests/test_questions.csv
+  deployment:
+    format: GGUF
+    quantization: Q4_K_M
+    runtime: Ollama
+    hf_repo: just-student-assistant/JUST-Qwen-LoRA-GGUF
+  limitations:
+  - Original QLoRA training notebook unavailable.
+  - Shared training settings are intended reconstruction settings.
+  - Exact QLoRA and Unsloth batch settings require verification.
+  - Phase 3 human reviewer provenance remains unconfirmed.
